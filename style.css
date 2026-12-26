@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1f2933;
+  --muted: #52606d;
+  --rule: #d9e0e6;
+  --accent: #0b5c8a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12181d;
+    --text: #e4e9ed;
+    --muted: #a3b0bb;
+    --rule: #2c3840;
+    --accent: #7cc4ec;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.page {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 10vh, 7rem) 1.5rem 3rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+p { margin: 0 0 1rem; }
+
+.tagline {
+  margin: 0.5rem 0 0;
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+
+.location {
+  margin: 0.25rem 0 2rem;
+  color: var(--muted);
+}
+
+.focus {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1.5rem 2.5rem;
+  margin: 2.5rem 0;
+  padding: 2rem 0 1rem;
+  border-block: 1px solid var(--rule);
+}
+
+footer {
+  margin-top: 3.5rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
